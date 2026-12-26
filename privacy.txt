@@ -58,10 +58,50 @@ YOUR ACCEPTANCE OF THESE TERMS
 By using this App, you signify your acceptance of this policy. If you do not agree to this policy, please do not use our App. Your continued use of the App following the posting of changes to this policy will be deemed your acceptance of those changes.
 We do not represent or warrant that our Websites/Apps will be available at all times, or that your use of the Websites/Apps will be uninterrupted or error-free. We are not responsible for your ability to access the Websites/Apps or for matters beyond our control. This Privacy Policy is governed by VietNam law, excluding its provisions on choice of law.
 
+ADDITIONAL INFORMATION FOR "WALLSWORN: HERO WALL DEFENSE"
+This section applies to the game Wallsworn: Hero Wall Defense (Android package com.cangzgame.wallsworn). Where it differs from the general sections of this Privacy Policy, this section applies to that game.
+
+1. What the game does not ask for
+Wallsworn has no account, no sign-in, no chat and no online community. It does not ask for your name, email address, telephone number, postal address, photographs, audio recordings, contacts or precise location, and it never sees your payment card details. Your progress is saved in a file on your own device, not on a server of ours (see also point 5 on Android backup).
+
+2. Services built into the game
+The game contains software from the companies below. They receive data directly from your device while you play, and they handle it under their own privacy policies.
+
+a) Google AdMob (Google Mobile Ads). The game only has video ads that you choose to watch for a reward. AdMob receives the advertising ID of your device and other device identifiers (such as the app set ID), your IP address, which is used to estimate your general location (never your precise location), your interactions with the ads and with the app (app launch, taps, video views), and diagnostic information such as crash logs and performance data. Google uses this to show and measure ads, personalised where the law and your choices allow it, and to prevent fraud. Google may share this data with its advertising partners.
+
+b) Google Analytics for Firebase. It helps us understand how the game is played, so that we can balance and improve it. It receives an identifier created for this installation of the game, the advertising ID, a coarse location derived from a masked IP address, device information (model, operating system version, language, country) and events about how you play, for example tutorial steps, journeys started and finished, menus opened, rewards claimed and the ID of a product you bought. These events do not contain your name or contact details.
+
+c) Firebase Remote Config. It lets us switch features on or off and tune settings without an update. It receives a Firebase installation ID, your country, language and time zone, the operating system version and the identifiers and version of the app.
+
+d) Google Play Billing and Unity In-App Purchasing. Purchases are paid through Google Play; we never receive your card or bank details. The game learns which product was bought, so that it can deliver it and restore it later. Unity's purchasing software also sends Unity a random installation ID, device information (model, operating system version, language, storage size), the details of an order (product ID, price, currency, transaction ID), diagnostic and performance data, and your IP address, from which a general location may be derived. Unity uses this to operate purchases and for analytics.
+
+e) Google Play In-App Review. The game may ask Google Play to show its rating card. A rating or review that you write there goes to Google Play, not to us through the game, and is handled under Google Play's rules.
+
+Privacy policies of these companies:
+Google (AdMob, Firebase, Google Analytics, Google Play): https://policies.google.com/privacy
+How Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites
+Firebase: https://firebase.google.com/support/privacy
+Unity: https://unity.com/legal/privacy-policy
+
+3. Sharing
+We have no servers of our own for this game and we keep no database of its players. Data leaves your device only as described in point 2, and goes to the companies named there, or as part of the Android backup described in point 5, which goes to your own Google account. The statement in "USE INFORMATION" that information is not distributed to unaffiliated third parties applies subject to this point.
+
+4. Your choices
+- In the European Economic Area, the United Kingdom and Switzerland, the game relies on Google's consent form. Until you have made your choice there, the game requests no ads and keeps analytics switched off, and analytics stay off if you do not allow information to be stored on or read from your device. Where this form applies to you, you can change your choice at any time in the game under Settings > "Ad privacy choices".
+- In other regions, analytics are on by default.
+- On any Android device you can reset or delete your advertising ID in the device settings (Google > Ads, or Privacy > Ads). Ads are then no longer personalised on the basis of that ID.
+- Watching an ad is always optional.
+
+5. Keeping and deleting data
+Your saved game is kept on your device. If backup is turned on in your Android settings, Android may also keep a copy of the game's data in your own Google account and restore it when you install the game again. We cannot see that copy; you can manage or turn off backups in the settings of your device or your Google account. Uninstalling the game, or clearing its data in the Android settings, deletes the data on the device and, unless it is restored from such a backup, resets the installation identifiers used by the services above. Data that those services already hold is kept under their own retention rules. To ask about data connected with this game, or to request its deletion, write to dev.cangzgame@gmail.com. Because the game has no accounts, we can find your data only through the identifiers of your installation, and we may need your help to find them.
+
+6. Age
+Wallsworn is intended for adults aged 18 and over. It is not directed to children, and we do not knowingly collect data from children.
+
 SUPPORT INFORMATION
 If you want ask questions and request support, please contact us by these ways below:
 Legal Address: No. 9, Alley 237, Vu Huu Street, Thanh Xuan Ward, Hanoi City, Vietnam.
 Telephone number: (+84)342851994
 Email: dev.cangzgame@gmail.com
 
-This document was last updated on september 23, 2025
+This document was last updated on December 27, 2026
